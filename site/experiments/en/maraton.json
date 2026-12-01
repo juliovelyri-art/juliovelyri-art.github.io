@@ -1,0 +1,73 @@
+{
+  "slug": "maraton",
+  "title": "My first marathon with an AI coach",
+  "kicker": "17 weeks, a knee with opinions and Claude as coach.",
+  "status": "Active",
+  "dates": "Jul 2026 – 13 Dec 2026",
+  "what": "I'm training for my first marathon with Claude as coach and analyst. I log every session and how I feel. Claude cross-checks the data and rewrites the week. I decide.",
+  "why": "I'd never run a marathon and didn't want to go in blind. And I wanted to see how far an AI can go when the lab is my own body.",
+  "stats": [
+    {
+      "n": "17",
+      "l": "weeks of plan"
+    },
+    {
+      "n": "60.5 km",
+      "l": "in the hardest week"
+    },
+    {
+      "n": "35 km",
+      "l": "test run, the longest run of my life"
+    },
+    {
+      "n": "8 of 10",
+      "l": "the minimum the knee needs before I run"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "In July I made a beautiful spreadsheet. It asked for 55 km a week. I was running 3.",
+        "On 7 August the knee said enough and everything stopped. That's where the 24-hour rule came from: the knee gets checked the day after every hard session, and it decides the next one. I came back with three 5 km tests."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "Every day I log what the watch, the ring and the gym say, and how my knee feels from 1 to 10. To run, I need an 8.",
+        "Claude compares the plan with what actually happened, looks for patterns and rewrites the week. If I get the same thing wrong twice, it turns it into a rule. Putting the whole block into the calendar took it 6 minutes.",
+        "I decide what matters: the goal, when to stop, when to swap an easy run for the mountains. And sometimes running 30 km when 26 were on the plan."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "In September I signed up for a 50 km challenge. I stopped on purpose at km 32. Getting to December in one piece mattered more than the photo.",
+        "In October the race changed date. The plan went from 15 to 17 weeks and we only touched the last ones. My calendar kept announcing the race in November.",
+        "Claude warned me five weeks in a row that my easy runs weren't easy. I ignored it until it became a hard rule. And the goal dropped from 3:30 to 3:45. What the long runs say outranks what I want."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "On 8 November I ran a 35 km test in 3 hours 16 minutes. The week of the 16th to the 22nd was the peak: 60.5 km, with fresh legs at the end.",
+        "Now it's time to taper. The result is pending: the race is on 13 December."
+      ]
+    }
+  ],
+  "lessons": [
+    "The ideal plan isn't the starting point. Start with what you can do today.",
+    "Changing a number in one place doesn't change it everywhere else. If you move a date, look for it everywhere.",
+    "Seeing the problem in the data doesn't change the habit. A rule you don't negotiate with does.",
+    "Stopping in time is also finishing.",
+    "Goals come down with the data. And that's fine."
+  ],
+  "tools": [
+    "Claude",
+    "Notion",
+    "Google Calendar",
+    "Strava"
+  ],
+  "links": []
+}

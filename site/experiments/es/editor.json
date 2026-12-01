@@ -1,0 +1,72 @@
+{
+  "slug": "editor",
+  "title": "Editor de vídeo automático",
+  "kicker": "Una frase y un vídeo. Sale un reel.",
+  "status": "En uso",
+  "dates": "nov 2026 – hoy",
+  "what": "Un editor que vive en mi Mac. Le doy una frase, busca la toma en mi galería, corrige el color y me devuelve un reel vertical con el texto donde no tapa ninguna cara.",
+  "why": "Quiero publicar mucho y tengo poco tiempo. Un vídeo con una frase parece una tontería, pero buscar la toma entre miles, recortarla, corregir el color y colocar el texto se come la tarde. Mi trabajo es dar ideas y revisar.",
+  "stats": [
+    {
+      "n": "50",
+      "l": "vídeos en una noche"
+    },
+    {
+      "n": "11 de 14",
+      "l": "aprobados en la primera tanda"
+    },
+    {
+      "n": "32",
+      "l": "reels analizados fotograma a fotograma"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "La primera versión salió una madrugada de noviembre, mientras yo dormía. Era mala. Letra grande en Arial, texto fijo que me tapaba la cara, una foto girada y clips de 2 segundos."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Yo decido el formato, el estilo y las frases. Claude escribe el código, elige las tomas y se revisa antes de enseñarme nada.",
+        "El salto vino de mirar. Analizamos fotograma a fotograma seis reels míos y 26 guardados. Todos hacían lo mismo: letra pequeña, con serifa, fija y en el hueco limpio del plano.",
+        "Colocar el texto resultó ser un problema de vista, no de diseño. El editor busca caras, mide qué zona de la imagen está más limpia y pone la frase ahí. Una cara es zona prohibida.",
+        "Luego aprendió a montar dentro de Edits, la app de vídeo de Instagram, con música con licencia. Así salieron 50 vídeos en una noche."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "Le pedí centrar todos los textos de golpe y me pisó uno que yo había retocado a mano. Gran fallo. Ahora, si un vídeo no coincide con lo que guardó, es mío y no lo toca.",
+        "En otro formato, Claude se puso entre 80 y 91 sobre 100. Yo le habría puesto bastante menos. La nota la pongo yo.",
+        "Y el audio. Programar desde fuera de Edits perdía la música. Prefiero parar que publicar a medias."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "La primera tanda, 10 reels, se programó de una vez: uno al día a las 20:00. Detrás hay un plan de 11 fases para medir, idear y revisar sin mí.",
+        "La publicación está parada hasta resolver el audio. Mi lema para lo que queda lejos: ya cruzaremos el puente cuando lleguemos al río."
+      ]
+    }
+  ],
+  "lessons": [
+    "El estilo se copia mirando, no suponiendo.",
+    "Una toma imperfecta que encaja con la frase gana a una bonita que no dice nada.",
+    "Lo que toco a mano es sagrado. La máquina no lo pisa."
+  ],
+  "tools": [
+    "Claude Code",
+    "Python",
+    "Edits de Instagram",
+    "Notion"
+  ],
+  "links": [
+    {
+      "label": "Ver mis reels en Instagram",
+      "href": "https://www.instagram.com/juliovelyri/"
+    }
+  ]
+}

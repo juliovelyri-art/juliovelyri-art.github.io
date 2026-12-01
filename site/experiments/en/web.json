@@ -1,0 +1,66 @@
+{
+  "slug": "web",
+  "title": "This website",
+  "kicker": "A voice note at night. A website in the morning.",
+  "status": "Ongoing",
+  "dates": "Nov 2026 – now",
+  "what": "The page you're on. A one-person portfolio, with a game in every project and a hidden terminal. In Spanish and English.",
+  "why": "I wanted a place of my own that showed what I do without depending on LinkedIn or Instagram. And I wanted to see if an AI could build it in my style, not a template's.",
+  "stats": [
+    {
+      "n": "1",
+      "l": "night for the first version"
+    },
+    {
+      "n": "4",
+      "l": "AI agents on the first night"
+    },
+    {
+      "n": "2",
+      "l": "languages"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "I sent Claude a voice note before bed: I wanted a minimal, playful website that didn't look like an AI made it. About me, NUDO and the experiments, with no private data and no jargon. And I wanted it done by the time I woke up.",
+        "By morning it was live. Three agents had read my notes and projects to pull out every fact with its source, and a fourth had played design critic."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "I gave the brief, the photos and the judgement. Claude wrote the code, the copy and the games, and tested it on desktop and mobile.",
+        "I reviewed it section by section on my phone, away from home. I said what was too much and what was missing, and the second version came out of those notes: less marathon, more real work, rules instead of advice and a page of its own for each experiment."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "The first version revolved around the marathon, as if it were my whole personality. It's something with an end date. Now it's just another experiment.",
+        "The link to my LinkedIn had an extra hyphen. The AI guessed it from my username and nobody checked. My own CV fixed it.",
+        "The photos in the first version didn't feel like me. The ones here now are mine, picked from my camera roll and edited so they look like they belong together."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "Live and changing. Next up: my own domain, and filling in experiments as they happen.",
+        "If you want to poke around, press the ` key (º on a Spanish keyboard) or the terminal button at the top right."
+      ]
+    }
+  ],
+  "lessons": [
+    "Reviewing on your phone, away from home, is the best test of whether something is quick to understand.",
+    "A guessed fact isn't a fact. Check even the obvious stuff.",
+    "The first version is for finding out what you're not."
+  ],
+  "tools": [
+    "Claude",
+    "Vite",
+    "GSAP",
+    "GitHub Pages"
+  ],
+  "links": []
+}

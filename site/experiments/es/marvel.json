@@ -1,0 +1,66 @@
+{
+  "slug": "marvel",
+  "title": "Camino a Doomsday",
+  "kicker": "Listas de pelis para terminarlas con amigos.",
+  "status": "En pausa",
+  "dates": "ago – sep 2026",
+  "what": "Una web para llevar listas de pelis y series: marcas lo que ves y sabes cuánto te queda. Puedes retar a tus amigos a terminar una lista, y ellos solo ven tu porcentaje, nunca los títulos.",
+  "why": "Soy fan de Marvel. Quería verme todas las películas y me construí un tracker conectándolo con una base de datos de pelis. Luego creció a listas compartidas con amigos.",
+  "stats": [
+    {
+      "n": "16",
+      "l": "listas sugeridas"
+    },
+    {
+      "n": "10",
+      "l": "personas por lista"
+    },
+    {
+      "n": "11 de 213",
+      "l": "títulos mal puestos, cazados"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "Empezó en agosto como prototipo en Base44, una herramienta para hacer apps sin programar. Una lista de 38 pelis y series de Marvel, en orden, y un botón para marcarlas.",
+        "Funcionaba. Pero todo vivía en casa ajena: las cuentas, los datos, todo."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "En septiembre la saqué de ahí y la pasé a una nube propia, con mis cuentas y mis datos. Dejó de ser solo Marvel: ahora busca en todo TMDB, una base de datos pública de pelis. Por eso cambió de nombre.",
+        "Yo decidí las reglas: amigos por @nombre o por enlace, tres niveles de privacidad y dos modos de lista compartida. Objetivo común, que no se acaba hasta que todos la terminan. O carrera: gana quien acabe primero. Claude escribió el código.",
+        "Si buscas un perfil privado, la app responde que no existe. Confirmar que existe ya sería contar algo."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "Al limpiar el código viejo, el robot de Base44 volvió a meter 887 líneas por su cuenta. Tuve que desconectarlo.",
+        "Las cuentas nuevas aparecían con una lista de Marvel que nadie había pedido. Y tus amigos la veían.",
+        "De 213 títulos en las listas sugeridas, 11 apuntaban a la peli equivocada. Buscabas Crash, la del Óscar, y salía una película oscura sin póster. Y la tarjeta de Marvel decía 49 títulos. Eran 47. Ahora cuenta sola."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "Funciona. No la toco desde septiembre: NUDO se llevó las noches.",
+        "Falta avisar cuando un amigo avanza o termina."
+      ]
+    }
+  ],
+  "lessons": [
+    "Lo que no enseñas también cuenta: un perfil privado, para los demás, no existe.",
+    "Un prototipo sin código sirve para saber si quieres la app. Para que sea tuya, hay que sacarla de ahí.",
+    "Un número escrito a mano envejece mal. Mejor que lo cuente la máquina."
+  ],
+  "tools": [
+    "Claude",
+    "Base44",
+    "TMDB"
+  ],
+  "links": []
+}

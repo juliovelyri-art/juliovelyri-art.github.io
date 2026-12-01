@@ -1,0 +1,62 @@
+{
+  "slug": "clipping",
+  "title": "Fábrica de clipping",
+  "kicker": "Un ordenador de casa que corta vídeos largos en clips. Ahora quiere contar historias.",
+  "status": "Cambiando de rumbo",
+  "dates": "nov 2026 – hoy",
+  "what": "Un ordenador de casa que escucha un vídeo largo, elige los mejores momentos y los corta en clips verticales con subtítulos. Todo con una IA que vive en casa.",
+  "why": "Quería un proyecto paralelo que no se comiera la atención que necesita NUDO.",
+  "stats": [
+    {
+      "n": "38 min",
+      "l": "para sacar 10 clips de un vídeo de 71"
+    },
+    {
+      "n": "0",
+      "l": "vídeos de otros subidos sin permiso"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "El clipping es cortar los mejores momentos de vídeos largos para publicarlos como clips cortos.",
+        "Antes de escribir una línea, miramos las normas. Subir vídeos de otros sin permiso y sin aportar nada no es viable. Elegí la vía limpia: solo campañas en las que el creador da permiso."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Yo puse las reglas y elijo los temas. Claude escribió el código desde mi Mac y lo instaló en el otro ordenador a distancia.",
+        "El ordenador pasa el vídeo a texto, una IA pequeña puntúa los momentos, corta en vertical y subtitula. Un vídeo de 71 minutos en inglés: 10 clips en 38 minutos, solo."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "La máquina funcionaba. Faltaba lo de fuera: cuentas y campañas. Probé una vez a entrar en una red social de forma automática con una cuenta de prueba. Me cerró la puerta. No insistí ni busqué atajos.",
+        "Nada de bots ni de trucos para esquivar a las redes. La IA propone y una persona decide qué se publica. Con esas reglas, lo lento era yo: las cuentas siguen pendientes."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "El 30 de noviembre cambié el foco. Ya no va a cortar vídeos de otros. Va a crear de cero vídeos animados, estilo píxel en 3D: mini historias en español.",
+        "Primer paso: darle voz. El resto, cuando lleguemos."
+      ]
+    }
+  ],
+  "lessons": [
+    "Lee las normas antes de escribir código. Me ahorró construir algo que no se podía usar.",
+    "Automatiza solo lo que antes has hecho a mano y has medido.",
+    "Si una red te cierra la puerta, no se busca la ventana."
+  ],
+  "tools": [
+    "Claude Code",
+    "Python",
+    "Whisper (pasa voz a texto)",
+    "Ollama (IA que vive en casa)",
+    "ffmpeg"
+  ],
+  "links": []
+}

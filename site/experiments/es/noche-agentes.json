@@ -1,0 +1,69 @@
+{
+  "slug": "noche-agentes",
+  "title": "La noche de los 17 agentes",
+  "kicker": "Me fui a dormir. 17 agentes auditaron mi app.",
+  "status": "Terminado",
+  "dates": "25-26 oct 2026",
+  "what": "Una noche en la que varios agentes de IA revisaron y arreglaron NUDO antes de mandarla a las tiendas. Ocho miran, ocho arreglan y uno revisa lo de los demás. Yo decido por la mañana.",
+  "why": "Quería mandar NUDO a Apple y a Google esa misma semana. No tengo un equipo que revise mi trabajo. Así que me monté uno para una noche.",
+  "stats": [
+    {
+      "n": "23:11 → 7:28",
+      "l": "de noche trabajando"
+    },
+    {
+      "n": "27",
+      "l": "arreglos esperando mi sí"
+    },
+    {
+      "n": "212 de 212",
+      "l": "comprobaciones superadas"
+    },
+    {
+      "n": "0",
+      "l": "cambios en la app sin mi permiso"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "Domingo por la noche. Quería ver la app en las tiendas cuanto antes. Faltaba alguien que la mirase con lupa.",
+        "Escribí las reglas antes que las tareas. Solo lectura sobre todo lo que está en marcha. Nada de publicar, gastar ni enviar. Y si algo es ambiguo, no adivines: mejor una pregunta en el informe que una suposición en la app."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Primera tanda: ocho agentes miran. Lo que pide Apple, lo que pide Google, el código, las alarmas, la ficha de la tienda y un panel de doce testers inventados que recorren la app leyendo el código.",
+        "Segunda tanda: ocho agentes arreglan. Cada arreglo en su propia rama, como propuesta. Ninguno puede aplicarlo.",
+        "Y uno revisa a todos con ojos frescos. La norma: nadie da por bueno su propio trabajo."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "El revisor tumbó el arreglo de otro agente. Un filtro de texto tardaba 16,5 segundos con un texto largo. El límite era 15. Lo devolvió con la solución probada.",
+        "Los testers inventados le dieron un 3,6 sobre 10 a «la usaría esta semana». Su primer minuto acababa en una pantalla vacía. Duele, pero mejor leerlo de una IA que de cien personas que no vuelven."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "A las 7:30 lo leí con el café y decidí qué entraba. Dos días después di el sí a una lista cerrada de arreglos. El resto se quedó en el cajón.",
+        "Tres semanas más tarde, la app estaba enviada a las dos tiendas. Desde esa noche trabajo así: lo pesado, antes de dormir. La decisión, por la mañana."
+      ]
+    }
+  ],
+  "lessons": [
+    "Nadie da por bueno su propio trabajo. Tampoco una IA.",
+    "Escribe las reglas antes que las tareas. Lo que no está prohibido, alguien lo acaba haciendo.",
+    "La máquina propone. Yo decido. Si algo sale mal, quiero que sea culpa mía."
+  ],
+  "tools": [
+    "Claude",
+    "Herdr",
+    "GitHub"
+  ],
+  "links": []
+}

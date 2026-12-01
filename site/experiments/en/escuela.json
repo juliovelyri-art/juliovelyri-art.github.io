@@ -1,0 +1,68 @@
+{
+  "slug": "escuela",
+  "title": "The School",
+  "kicker": "A computer at home that studies at night.",
+  "status": "Done",
+  "dates": "Nov 2026",
+  "what": "A computer at home that stays up reading courses and videos. By morning it has notes, lessons and plans for me and for NUDO. Claude plays teacher and marks the homework.",
+  "why": "I had courses on personal branding, scriptwriting and startups saved that I was never going to watch. I wanted someone to study them for me, without my stuff leaving the house.",
+  "stats": [
+    {
+      "n": "91",
+      "l": "sources and lessons"
+    },
+    {
+      "n": "73,000 → 613",
+      "l": "words from one course"
+    },
+    {
+      "n": "3 of 91",
+      "l": "lessons with made-up numbers, caught"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "That computer was already working days in my clipping factory. At night it sat idle. So I gave it homework.",
+        "The student is a small AI that lives on that computer. The teacher is Claude. I set the syllabus and read the marks."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "It doesn't watch videos: it reads. It pulls the subtitles, splits them into chunks of about 1,200 words and takes notes on each one. From that it writes one lesson per source and, at the end of each round, a summary per topic and a plan.",
+        "It's slow. A 6-hour course took it 3 hours of studying without a break.",
+        "The rules are short. It doesn't publish, doesn't touch accounts and doesn't log in to anything. Whatever it doesn't know, it turns into questions for me."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "YouTube stopped giving me subtitles for more than a day. Plan B: download just the audio, turn it into text at home and delete it.",
+        "Sometimes it grabbed an automatic dub in Ukrainian or Indonesian and transcribed rubbish. Now it picks the original track and, if it isn't Spanish or English, it stops instead of making things up.",
+        "The worst one: the School declared “50 of 50” done. I asked about the 6-hour course and it wasn't there. Another 24 videos were missing too, written off on the first night as “no text” when they were only blocked."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "It finished on 20 November: 91 sources, 91 lessons, 10 summaries and 2 plans. This time, checked source by source.",
+        "Then came the teacher's marking. The numbers came from the text in 88 of 91 lessons. But it summarises brutally: a 73,000-word course ended up as 613, and in one place a “more” turned into a “less”. They're drafts, not the truth.",
+        "What it learned is already at work. The cuts-and-hooks guide in my video editor comes from its summaries."
+      ]
+    }
+  ],
+  "lessons": [
+    "Check the machine. “Done” means comparing what was planned with what got done.",
+    "A small AI writes drafts. The judgement has to come from somewhere else.",
+    "An old, patient machine gets more done than a new one switched off."
+  ],
+  "tools": [
+    "Claude Code",
+    "Python",
+    "Ollama (AI that lives at home)",
+    "Whisper (turns speech into text)"
+  ],
+  "links": []
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "panel",
+  "title": "Life dashboard",
+  "kicker": "One screen so I don't have to open five apps every morning.",
+  "status": "In use",
+  "dates": "Oct 2026 – now",
+  "what": "A page that pulls my day together: schedule, weather, five things to focus on, three anchors and how the marathon is going. It reads my notes, the calendar and the weather, and sorts it all out by itself.",
+  "why": "Every morning I opened the calendar, my notes, my email, the weather and the race plan. Five apps to find out what was on today. I wanted one screen that told me without me having to think.",
+  "stats": [
+    {
+      "n": "10",
+      "l": "versions in 7 weeks"
+    },
+    {
+      "n": "3",
+      "l": "anchors a day"
+    },
+    {
+      "n": "5",
+      "l": "things to focus on"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "I started with a huge wish list: email, alerts, birthdays, money, supplements, training. All on one screen.",
+        "The first version came out on 4 October. It had everything. Too much."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "I decide what goes in and what comes out. Claude writes the code and logs every version in Notion: what changed, what broke and what's left. Every version comes from something I didn't like while using it.",
+        "The focus is five things a day: two for NUDO, two for content and one personal. The anchors are the bare minimum I do no matter what: content, movement and NUDO. One tap to tick them off."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "I gave it streaks, like every habit app. They lasted a day. I took them out that same afternoon.",
+        "The dashboard was counting down to a race that had moved by two weeks. The date was typed by hand into the code. Same with the kilometres: it showed 461 when I'd done 529. A whole week was missing that nobody had added up. Now it reads them from my workouts every Monday.",
+        "And Notion has a query limit. The dashboard burned through it by refreshing and filled the screen with errors. Now it only asks for what it needs: daily stuff once a day, weekly stuff on Mondays."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "I look at it in the morning and a couple of times at the end of the day. It's on version 1.7. The best thing I've done to it is take things away: streaks, email and alerts, gone.",
+        "One batch left: a weekly review of what isn't daily, and countdowns to the dates that matter. Then, version 2."
+      ]
+    }
+  ],
+  "lessons": [
+    "The best thing you can do to a tool is take things away.",
+    "A number typed by hand into the code ages badly.",
+    "Building it for myself lets me get things wrong fast: ten versions in seven weeks."
+  ],
+  "tools": [
+    "Claude",
+    "Notion",
+    "Google Calendar",
+    "AccuWeather"
+  ],
+  "links": []
+}

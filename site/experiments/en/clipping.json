@@ -1,0 +1,62 @@
+{
+  "slug": "clipping",
+  "title": "Clipping factory",
+  "kicker": "A computer at home that cuts long videos into clips. Now it wants to tell stories.",
+  "status": "Changing course",
+  "dates": "Nov 2026 – now",
+  "what": "A computer at home that listens to a long video, picks the best moments and cuts them into vertical clips with subtitles. All with an AI that lives at home.",
+  "why": "I wanted a side project that wouldn't eat into the attention NUDO needs.",
+  "stats": [
+    {
+      "n": "38 min",
+      "l": "to get 10 clips out of a 71-minute video"
+    },
+    {
+      "n": "0",
+      "l": "other people's videos posted without permission"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "Clipping means cutting the best moments of long videos to post them as short clips.",
+        "Before writing a single line, we read the rules. Uploading other people's videos without permission and without adding anything isn't viable. I took the clean route: only campaigns where the creator gives permission."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "I set the rules and pick the topics. Claude wrote the code from my Mac and installed it on the other computer remotely.",
+        "The computer turns the video into text, a small AI scores the moments, crops it vertical and adds subtitles. A 71-minute video in English: 10 clips in 38 minutes, on its own."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "The machine worked. What was missing was outside it: accounts and campaigns. I tried once to log in to a social network automatically with a test account. It shut the door. I didn't push it or look for shortcuts.",
+        "No bots, no tricks to dodge the platforms. The AI suggests and a person decides what gets posted. With those rules, the slow part was me: the accounts are still pending."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "On 30 November I changed the focus. It won't cut other people's videos any more. It'll create animated videos from scratch, in a 3D pixel style: mini stories in Spanish.",
+        "First step: giving it a voice. The rest, when we get there."
+      ]
+    }
+  ],
+  "lessons": [
+    "Read the rules before you write code. It saved me building something I couldn't use.",
+    "Only automate what you've already done by hand and measured.",
+    "If a platform shuts the door, you don't look for a window."
+  ],
+  "tools": [
+    "Claude Code",
+    "Python",
+    "Whisper (turns speech into text)",
+    "Ollama (AI that lives at home)",
+    "ffmpeg"
+  ],
+  "links": []
+}

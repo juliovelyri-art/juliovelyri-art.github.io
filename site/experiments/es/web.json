@@ -1,0 +1,66 @@
+{
+  "slug": "web",
+  "title": "Esta web",
+  "kicker": "Un audio de voz por la noche. Una web por la mañana.",
+  "status": "En marcha",
+  "dates": "nov 2026 – hoy",
+  "what": "La página en la que estás. Un portfolio de una sola persona, con un juego en cada proyecto y una terminal escondida. En español y en inglés.",
+  "why": "Quería un sitio propio que enseñara lo que hago sin depender de LinkedIn ni de Instagram. Y quería ver si una IA podía hacerlo con mi estilo, no con el de una plantilla.",
+  "stats": [
+    {
+      "n": "1",
+      "l": "noche para la primera versión"
+    },
+    {
+      "n": "4",
+      "l": "agentes de IA la primera noche"
+    },
+    {
+      "n": "2",
+      "l": "idiomas"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "Le mandé a Claude un audio de voz antes de dormir: quería una web minimalista, juguetona y que no pareciera hecha por una IA. Que hablara de mí, de NUDO y de los experimentos, sin datos privados ni tecnicismos. Y la quería terminada para cuando me despertara.",
+        "Por la mañana estaba publicada. Tres agentes habían leído mis notas y mis proyectos para sacar cada dato con su fuente, y un cuarto había hecho de crítico de diseño."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Yo puse el encargo, las fotos y el criterio. Claude escribió el código, los textos y los juegos, y lo probó en escritorio y en móvil.",
+        "La revisé sección por sección desde el móvil, fuera de casa. Le dije qué sobraba y qué faltaba, y la segunda versión salió de esas notas: menos maratón, más trabajo de verdad, normas en vez de consejos y una página propia para cada experimento."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "La primera versión giraba alrededor de la maratón, como si fuera toda mi personalidad. Es algo con fecha de fin. Ahora es un experimento más.",
+        "El enlace a mi LinkedIn tenía un guion de más. Lo dedujo la IA de mi nombre de usuario y nadie lo comprobó. Lo arregló mi propio CV.",
+        "Las fotos de la primera versión no me representaban. Las de ahora son mías, elegidas de mi galería y retocadas para que se parezcan entre ellas."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "Viva y cambiando. Lo siguiente es el dominio propio y seguir rellenando experimentos a medida que salgan.",
+        "Si quieres curiosear, pulsa la tecla º o el botón de la terminal arriba a la derecha."
+      ]
+    }
+  ],
+  "lessons": [
+    "Revisar desde el móvil, fuera de casa, es la mejor prueba de que algo se entiende rápido.",
+    "Un dato deducido no es un dato. Comprueba hasta lo obvio.",
+    "La primera versión sirve para saber qué no eres."
+  ],
+  "tools": [
+    "Claude",
+    "Vite",
+    "GSAP",
+    "GitHub Pages"
+  ],
+  "links": []
+}

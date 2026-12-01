@@ -1,0 +1,66 @@
+{
+  "slug": "panel",
+  "title": "Panel de vida",
+  "kicker": "Una pantalla para no abrir cinco apps cada mañana.",
+  "status": "En uso",
+  "dates": "oct 2026 – hoy",
+  "what": "Una página que junta mi día: agenda, tiempo, cinco cosas en las que centrarme, tres anclas y cómo voy con la maratón. Lee mis notas, el calendario y el tiempo, y lo ordena solo.",
+  "why": "Cada mañana abría el calendario, mis notas, el correo, el tiempo y el plan de carrera. Cinco apps para saber qué tocaba hoy. Quería una sola pantalla que me lo dijera sin pensar.",
+  "stats": [
+    {
+      "n": "10",
+      "l": "versiones en 7 semanas"
+    },
+    {
+      "n": "3",
+      "l": "anclas al día"
+    },
+    {
+      "n": "5",
+      "l": "cosas de foco"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "Empecé con una lista de deseos enorme: correo, alertas, cumpleaños, dinero, suplementos, entrenamiento. Todo en una pantalla.",
+        "La primera versión salió el 4 de octubre. Tenía de todo. Demasiado."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Yo decido qué entra y qué sale. Claude escribe el código y apunta cada versión en Notion: qué cambió, qué falló y qué queda. Cada versión nace de algo que no me gustó al usarlo.",
+        "El foco son cinco cosas al día: dos de NUDO, dos de contenido y una personal. Las anclas son lo mínimo que hago sí o sí: contenido, movimiento y NUDO. Se marcan con un toque."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "Le puse rachas, como todas las apps de hábitos. Duraron un día. Las quité esa misma tarde.",
+        "El panel me contaba los días para una carrera que se había movido dos semanas. La fecha estaba escrita a mano en el código. Con los kilómetros, igual: marcaba 461 cuando llevaba 529. Faltaba una semana entera que nadie sumó. Ahora los lee solo de mis entrenos cada lunes.",
+        "Y Notion tiene un límite de consultas. El panel lo agotaba a base de refrescar y llenaba la pantalla de errores. Ahora pregunta lo justo: lo diario una vez al día, lo semanal los lunes."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "Lo miro por la mañana y un par de veces al final del día. Va por la versión 1.7. Lo mejor que le he hecho ha sido quitarle cosas: rachas, correo y alertas, fuera.",
+        "Queda una tanda: un repaso semanal de lo que no es diario y cuentas atrás para las fechas que importan. Después, la versión 2."
+      ]
+    }
+  ],
+  "lessons": [
+    "Lo mejor que le puedes hacer a una herramienta es quitarle cosas.",
+    "Un número escrito a mano en el código envejece mal.",
+    "Hacerlo para mí me deja equivocarme rápido: diez versiones en siete semanas."
+  ],
+  "tools": [
+    "Claude",
+    "Notion",
+    "Google Calendar",
+    "AccuWeather"
+  ],
+  "links": []
+}

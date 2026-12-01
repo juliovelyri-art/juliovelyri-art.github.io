@@ -1,0 +1,73 @@
+{
+  "slug": "maraton",
+  "title": "Mi primera maratón con la IA de coach",
+  "kicker": "17 semanas, una rodilla con opinión y Claude de entrenador.",
+  "status": "Activo",
+  "dates": "jul 2026 – 13 dic 2026",
+  "what": "Preparo mi primera maratón con Claude como entrenador y analista. Yo apunto cada entreno y cómo me siento. Claude cruza los datos y reescribe la semana. Yo decido.",
+  "why": "Nunca había corrido una maratón y no quería ir a ciegas. Y quería ver hasta dónde llega una IA cuando el laboratorio es mi propio cuerpo.",
+  "stats": [
+    {
+      "n": "17",
+      "l": "semanas de plan"
+    },
+    {
+      "n": "60,5 km",
+      "l": "en la semana más dura"
+    },
+    {
+      "n": "35 km",
+      "l": "de ensayo, la tirada más larga de mi vida"
+    },
+    {
+      "n": "8 de 10",
+      "l": "lo mínimo que pide la rodilla para correr"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "En julio me hice un Excel precioso. Pedía 55 km a la semana. Yo corría 3.",
+        "El 7 de agosto la rodilla dijo basta y se paró todo. Nació la regla de las 24 horas: la rodilla se mira al día siguiente de cada sesión fuerte, y ella decide la siguiente. Volví con tres pruebas de 5 km."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Cada día apunto lo que dicen el reloj, el anillo y el gimnasio, y cómo noto la rodilla del 1 al 10. Para correr hace falta un 8.",
+        "Claude compara lo previsto con lo real, busca patrones y reescribe la semana. Si me equivoco dos veces en lo mismo, lo convierte en regla. Montar el bloque entero en el calendario le llevó 6 minutos.",
+        "Yo decido lo que importa: la meta, cuándo parar, cuándo cambiar un rodaje por montaña. Y a veces correr 30 km cuando tocaban 26."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "En septiembre me apunté a un reto de 50 km. Paré a propósito en el km 32. Llegar entero a diciembre importaba más que la foto.",
+        "En octubre la carrera cambió de fecha. El plan pasó de 15 a 17 semanas y solo tocamos las últimas. Mi calendario siguió anunciando la carrera en noviembre.",
+        "Claude me avisó cinco semanas seguidas de que mis rodajes suaves no eran suaves. No le hice caso hasta que fue una regla dura. Y la meta bajó de 3:30 a 3:45. Lo que dicen las tiradas largas manda más que lo que yo quiera."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "El 8 de noviembre corrí 35 km de ensayo en 3 horas y 16 minutos. La semana del 16 al 22 fue el pico: 60,5 km, con las piernas frescas al final.",
+        "Ahora toca bajar la carga. El resultado está pendiente: la carrera es el 13 de diciembre."
+      ]
+    }
+  ],
+  "lessons": [
+    "El plan ideal no es el punto de partida. Empieza por lo que puedes hacer hoy.",
+    "Cambiar un dato en un sitio no lo cambia en los demás. Si mueves una fecha, búscala en todas partes.",
+    "Ver el problema en los datos no cambia el hábito. Lo cambia una regla que no se negocia.",
+    "Parar a tiempo también es terminar.",
+    "Las metas bajan con los datos. Y no pasa nada."
+  ],
+  "tools": [
+    "Claude",
+    "Notion",
+    "Google Calendar",
+    "Strava"
+  ],
+  "links": []
+}

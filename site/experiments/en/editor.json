@@ -1,0 +1,72 @@
+{
+  "slug": "editor",
+  "title": "Automatic video editor",
+  "kicker": "One line and one video. Out comes a reel.",
+  "status": "In use",
+  "dates": "Nov 2026 – now",
+  "what": "An editor that lives on my Mac. I give it a line, it finds the shot in my camera roll, fixes the colour and hands me back a vertical reel with the text where it doesn't cover anyone's face.",
+  "why": "I want to post a lot and I don't have much time. A video with one line of text looks like nothing, but finding the shot among thousands, cropping it, fixing the colour and placing the text eats the whole afternoon. My job is to come up with ideas and review.",
+  "stats": [
+    {
+      "n": "50",
+      "l": "videos in one night"
+    },
+    {
+      "n": "11 of 14",
+      "l": "approved in the first batch"
+    },
+    {
+      "n": "32",
+      "l": "reels analysed frame by frame"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "The first version came out in the small hours one night in November, while I slept. It was bad. Big Arial lettering, fixed text covering my face, a sideways photo and 2-second clips."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "I decide the format, the style and the lines. Claude writes the code, picks the shots and checks its own work before showing me anything.",
+        "The leap came from looking. We went frame by frame through six of my reels and 26 saved ones. They all did the same thing: small serif text, fixed in place, in the clean part of the shot.",
+        "Placing the text turned out to be a vision problem, not a design one. The editor looks for faces, measures which part of the image is cleanest and puts the line there. A face is a no-go zone.",
+        "Then it learned to edit inside Edits, Instagram's video app, with licensed music. That's how 50 videos came out in one night."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "I asked it to centre all the texts in one go and it overwrote one I'd fixed by hand. Big mistake. Now, if a video doesn't match what it saved, it's mine and it doesn't touch it.",
+        "On another format, Claude gave itself between 80 and 91 out of 100. I'd have given it a lot less. I do the marking.",
+        "And then the audio. Scheduling from outside Edits lost the music. I'd rather stop than publish half a job."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "The first batch, 10 reels, was scheduled in one go: one a day at 20:00. Behind it there's an 11-phase plan to measure, come up with ideas and review without me.",
+        "Publishing is on hold until the audio is sorted. My motto for anything far off: we'll cross that bridge when we come to it."
+      ]
+    }
+  ],
+  "lessons": [
+    "You copy a style by looking, not by guessing.",
+    "An imperfect shot that fits the line beats a pretty one that says nothing.",
+    "What I touch by hand is sacred. The machine doesn't overwrite it."
+  ],
+  "tools": [
+    "Claude Code",
+    "Python",
+    "Instagram Edits",
+    "Notion"
+  ],
+  "links": [
+    {
+      "label": "See my reels on Instagram",
+      "href": "https://www.instagram.com/juliovelyri/"
+    }
+  ]
+}

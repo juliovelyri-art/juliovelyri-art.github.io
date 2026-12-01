@@ -1,0 +1,66 @@
+{
+  "slug": "fotos",
+  "title": "Galería y limpia de fotos",
+  "kicker": "Miles de fotos. El botón de borrar lo pulso yo.",
+  "status": "En pausa",
+  "dates": "nov 2026",
+  "what": "Una herramienta en mi ordenador que revisa la galería. Detecta fotos repetidas, capturas y fotos movidas, y propone en qué álbum va cada una. Yo reviso y decido.",
+  "why": "Tenía la galería llena de fotos sin ordenar. Además necesitaba encontrar mis propias tomas para el editor de vídeo. Ordenarlas a mano no iba a pasar nunca.",
+  "stats": [
+    {
+      "n": "442",
+      "l": "fotos fuera en 3 tandas"
+    },
+    {
+      "n": "105",
+      "l": "duplicadas en 72 grupos"
+    },
+    {
+      "n": "36",
+      "l": "fotos por hoja de revisión"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "Nació la misma noche que el editor de vídeo, del 4 al 5 de noviembre. Para editar necesitaba mis fotos. Al mirarlas, el problema era otro: miles sin orden.",
+        "Primer susto: la mayoría de mis fotos y vídeos no estaban en el Mac. Vivían solo en la nube."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "Trabaja sobre una copia de la base de datos de Fotos. La biblioteca de verdad no se toca.",
+        "Clasifica en hojas de 36 fotos numeradas: personas, comida, entreno, viajes. Las repetidas las busca por momento y parecido, y de cada grupo se quedan las mejores. Las favoritas son intocables.",
+        "Después me enseña una página para revisar. Marco cada foto con un sí o un no. Lo aprobado va a un álbum y lo borro yo desde Fotos. Yo decido; Claude escribió la herramienta."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "Al principio juntaba como repetidas fotos de cielos distintos. Un cielo azul se parece mucho a otro cielo azul.",
+        "El detector de fotos movidas marcaba como borrosos retratos suaves y fotos de perro. Por eso nunca borra: solo propone revisar.",
+        "Y por código no se puede borrar una foto de la biblioteca de Apple. Me pareció un fallo. Ahora me parece perfecto."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "Tres tandas hechas, 442 fotos fuera. Me quedan 79 dudosas por revisar y decidir para qué sirve cada álbum.",
+        "Aún no sé por qué la base de datos y la app de Fotos no cuentan lo mismo. Lo apunto y sigo. Los vídeos son la fase 2."
+      ]
+    }
+  ],
+  "lessons": [
+    "Que la herramienta no pueda borrar es una ventaja, no un límite.",
+    "La máquina propone y yo decido. En ese orden.",
+    "Los detectores automáticos se equivocan con lo bonito: un retrato suave parece una foto movida."
+  ],
+  "tools": [
+    "Claude",
+    "Python",
+    "Fotos de Apple"
+  ],
+  "links": []
+}

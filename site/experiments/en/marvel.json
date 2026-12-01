@@ -1,0 +1,66 @@
+{
+  "slug": "marvel",
+  "title": "Road to Doomsday",
+  "kicker": "Film lists to finish with friends.",
+  "status": "Paused",
+  "dates": "Aug – Sep 2026",
+  "what": "A website for keeping lists of films and shows: you tick off what you watch and see how much is left. You can challenge your friends to finish a list, and they only see your percentage, never the titles.",
+  "why": "I'm a Marvel fan. I wanted to watch every film, so I built myself a tracker hooked up to a film database. Then it grew into lists shared with friends.",
+  "stats": [
+    {
+      "n": "16",
+      "l": "suggested lists"
+    },
+    {
+      "n": "10",
+      "l": "people per list"
+    },
+    {
+      "n": "11 of 213",
+      "l": "wrong titles, caught"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "It started in August as a prototype in Base44, a tool for making apps without coding. A list of 38 Marvel films and shows, in order, and a button to tick them off.",
+        "It worked. But everything lived in someone else's house: the accounts, the data, all of it."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "In September I moved it out of there and moved it to a cloud of my own, with my own accounts and data. It stopped being just Marvel: now it searches the whole of TMDB, a public film database. That's why it changed its name.",
+        "I decided the rules: friends by @username or by link, three privacy levels and two shared-list modes. Shared goal, which isn't over until everyone finishes. Or race: whoever finishes first wins. Claude wrote the code.",
+        "If you search for a private profile, the app says it doesn't exist. Confirming that it exists would already be telling you something."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "While I was cleaning out the old code, the Base44 bot put 887 lines back in on its own. I had to disconnect it.",
+        "New accounts showed up with a Marvel list nobody had asked for. And your friends could see it.",
+        "Of 213 titles in the suggested lists, 11 pointed to the wrong film. You searched for Crash, the Oscar one, and got some obscure film with no poster. And the Marvel card said 49 titles. There were 47. Now it counts them itself."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "It works. I haven't touched it since September: NUDO took my evenings.",
+        "It still needs to tell you when a friend makes progress or finishes."
+      ]
+    }
+  ],
+  "lessons": [
+    "What you don't show counts too: to everyone else, a private profile doesn't exist.",
+    "A no-code prototype tells you whether you want the app. To make it yours, you have to get it out of there.",
+    "A number typed in by hand ages badly. Better to let the machine count."
+  ],
+  "tools": [
+    "Claude",
+    "Base44",
+    "TMDB"
+  ],
+  "links": []
+}

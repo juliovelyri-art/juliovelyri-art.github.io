@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.claude/
+# páginas generadas desde /site (no se editan a mano)
+/index.html
+/404.html
+/en/
+/experimentos/

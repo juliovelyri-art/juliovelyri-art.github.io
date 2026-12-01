@@ -1,0 +1,69 @@
+{
+  "slug": "noche-agentes",
+  "title": "The night of the 17 agents",
+  "kicker": "I went to bed. 17 agents audited my app.",
+  "status": "Done",
+  "dates": "25-26 Oct 2026",
+  "what": "One night when a group of AI agents reviewed and fixed NUDO before it went to the stores. Eight look, eight fix and one reviews everyone else's work. I decide in the morning.",
+  "why": "I wanted to send NUDO to Apple and Google that same week. I don't have a team to review my work. So I built one for a night.",
+  "stats": [
+    {
+      "n": "23:11 → 7:28",
+      "l": "of overnight work"
+    },
+    {
+      "n": "27",
+      "l": "fixes waiting for my yes"
+    },
+    {
+      "n": "212 of 212",
+      "l": "checks passed"
+    },
+    {
+      "n": "0",
+      "l": "changes to the app without my permission"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "Sunday night. I wanted the app in the stores as soon as possible. It needed someone to go over it with a magnifying glass.",
+        "I wrote the rules before the tasks. Read-only on everything that's live. No publishing, no spending, no sending. And if something is ambiguous, don't guess: better a question in the report than an assumption in the app."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "First round: eight agents look. What Apple asks for, what Google asks for, the code, the alerts, the store listing and a panel of twelve made-up testers who go through the app by reading the code.",
+        "Second round: eight agents fix. Each fix on its own branch, as a proposal. None of them can apply it.",
+        "And one reviews them all with fresh eyes. The rule: nobody signs off on their own work."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "The reviewer knocked back another agent's fix. A text filter took 16.5 seconds on a long text. The limit was 15. It sent it back with a tested solution.",
+        "The made-up testers gave “I'd use it this week” a 3.6 out of 10. Their first minute ended on an empty screen. It hurts, but better to read it from an AI than from a hundred people who never come back."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "At 7:30 I read it over coffee and decided what went in. Two days later I said yes to a closed list of fixes. The rest went in the drawer.",
+        "Three weeks later, the app had been submitted to both stores. Since that night I work like this: the heavy lifting before bed. The decision in the morning."
+      ]
+    }
+  ],
+  "lessons": [
+    "Nobody signs off on their own work. Not even an AI.",
+    "Write the rules before the tasks. Whatever isn't forbidden, someone ends up doing.",
+    "The machine suggests. I decide. If something goes wrong, I want it to be my fault."
+  ],
+  "tools": [
+    "Claude",
+    "Herdr",
+    "GitHub"
+  ],
+  "links": []
+}

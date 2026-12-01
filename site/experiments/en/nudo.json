@@ -1,0 +1,71 @@
+{
+  "slug": "nudo",
+  "title": "NUDO",
+  "kicker": "An app for meeting people through sport. Less chat, more plans.",
+  "status": "Approved",
+  "dates": "May 2026 – now",
+  "what": "An app for meeting people who train like you do. You say which sports you do and what you're after (training, friendship or dating), you see people and plans nearby, and you meet up in person.",
+  "why": "People who train can't find people like them. The usual apps show you random faces you'll never cross paths with. I wanted to try something else: a match based on a shared habit, not a face.",
+  "stats": [
+    {
+      "n": "75",
+      "l": "days from the first line of code to the stores"
+    },
+    {
+      "n": "0",
+      "l": "developers on the payroll"
+    },
+    {
+      "n": "130+",
+      "l": "proposed code changes, every one with my yes"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "How it started",
+      "p": [
+        "In May I built a prototype in a no-code tool. Ugly, but real. Real people tried it.",
+        "They told me the swipe wasn't needed. I listened: you read a profile by scrolling down, like a file card. And I added a rule of my own: less chat, more plans. You only chat with people who've also said yes to you."
+      ]
+    },
+    {
+      "h": "How it was built",
+      "p": [
+        "On 2 September we started from scratch: a native app for iPhone and Android. I decide what gets built and why. Claude writes the code.",
+        "From the start I watched the spend with my FinOps hat on. Nothing new that costs money every month without asking me first.",
+        "Another rule: if there's a standard, copy it. The search radius works like it does in the apps you already know. I don't need to reinvent a slider.",
+        "Your location is never shared. Only a rounded distance."
+      ]
+    },
+    {
+      "h": "What went wrong",
+      "p": [
+        "Apple's developer account was stuck for more than a month. Instead of waiting, I put Android into the first version. The delay turned into another platform.",
+        "The waiting list taught me the most expensive lesson. While I was posting on Instagram, it grew. When I stopped posting, it stopped dead. NUDO doesn't get an audience just by existing: if I don't push, nobody comes in."
+      ]
+    },
+    {
+      "h": "Where it is now",
+      "p": [
+        "Apple said yes on 18 November and Google on the 23rd. I could have released the iPhone version a few days earlier. I didn't: they launch together.",
+        "On 7 December it launches in Spain. Now comes the hard part: getting real people to use it."
+      ]
+    }
+  ],
+  "lessons": [
+    "Something mediocre in the real world teaches you more than something perfect in Notion.",
+    "If there's a standard, copy it. Only innovate where your difference is.",
+    "A product doesn't bring people in just by existing. Without a push, the list stalls."
+  ],
+  "tools": [
+    "Claude",
+    "Base44",
+    "React Native"
+  ],
+  "links": [
+    {
+      "label": "Visit nudo.me",
+      "href": "https://nudo.me"
+    }
+  ]
+}

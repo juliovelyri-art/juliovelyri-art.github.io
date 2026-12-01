@@ -1,0 +1,68 @@
+{
+  "slug": "escuela",
+  "title": "La Escuela",
+  "kicker": "Un ordenador de casa que estudia de noche.",
+  "status": "Terminado",
+  "dates": "nov 2026",
+  "what": "Un ordenador de casa que se queda despierto leyendo cursos y vídeos. Por la mañana tiene apuntes, lecciones y planes para mí y para NUDO. Claude hace de profe y corrige los deberes.",
+  "why": "Tenía cursos de marca personal, guiones y startups guardados que nunca iba a ver. Quería que alguien los estudiara por mí, sin que mis cosas salieran de casa.",
+  "stats": [
+    {
+      "n": "91",
+      "l": "fuentes y lecciones"
+    },
+    {
+      "n": "73.000 → 613",
+      "l": "palabras de un curso"
+    },
+    {
+      "n": "3 de 91",
+      "l": "lecciones con cifras inventadas, cazadas"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "Ese ordenador ya trabajaba de día en mi fábrica de clipping. De noche estaba parado. Le puse deberes.",
+        "El alumno es una IA pequeña que vive en ese ordenador. El profe es Claude. Yo pongo el temario y leo las notas."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "No ve vídeos: lee. Saca los subtítulos, los parte en trozos de unas 1.200 palabras y toma apuntes de cada uno. Con eso escribe una lección por fuente y, al cerrar cada ronda, un resumen por tema y un plan.",
+        "Va despacio. Un curso de 6 horas le costó 3 horas de estudio sin levantarse.",
+        "Las reglas, cortas. No publica, no toca cuentas y no inicia sesión en nada. Lo que no sabe, lo convierte en preguntas para mí."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "YouTube dejó de darme los subtítulos más de un día. Plan B: bajar solo el audio, pasarlo a texto en casa y borrarlo.",
+        "A veces cogía un doblaje automático en ucraniano o indonesio y transcribía basura. Ahora elige la pista original y, si no es español o inglés, se para en vez de inventar.",
+        "El peor: la Escuela dio «50 de 50» por terminado. Pregunté por el curso de 6 horas y no estaba. Faltaban también 24 vídeos, descartados la primera noche como «sin texto» cuando solo estaban bloqueados."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "Terminó el 20 de noviembre: 91 fuentes, 91 lecciones, 10 resúmenes y 2 planes. Esta vez, comprobado fuente a fuente.",
+        "Luego la corrección del profe. Las cifras salían del texto en 88 de 91 lecciones. Pero resume a lo bestia: un curso de 73.000 palabras quedó en 613, y en un sitio un «más» se convirtió en «menos». Son borradores, no verdad.",
+        "Lo que aprendió ya trabaja. La guía de cortes y ganchos de mi editor de vídeo sale de sus resúmenes."
+      ]
+    }
+  ],
+  "lessons": [
+    "Verifica a la máquina. «Terminado» es comparar lo planeado con lo hecho.",
+    "Una IA pequeña escribe borradores. El criterio lo pone otra cosa.",
+    "Una máquina vieja y paciente rinde más que una nueva apagada."
+  ],
+  "tools": [
+    "Claude Code",
+    "Python",
+    "Ollama (IA que vive en casa)",
+    "Whisper (pasa voz a texto)"
+  ],
+  "links": []
+}

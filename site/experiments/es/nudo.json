@@ -1,0 +1,71 @@
+{
+  "slug": "nudo",
+  "title": "NUDO",
+  "kicker": "Una app para conocer gente a través del deporte. Menos chat, más plan.",
+  "status": "Aprobada",
+  "dates": "may 2026 – hoy",
+  "what": "Una app para conocer gente que entrena como tú. Dices qué deportes haces y a qué vienes (entrenar, amistad o pareja), ves gente y planes cerca y quedáis en persona.",
+  "why": "La gente que entrena no encuentra a gente como ella. Las apps de siempre te enseñan caras al azar que nunca te vas a cruzar. Yo quería probar otra cosa: que el match no fuera una cara, sino un hábito compartido.",
+  "stats": [
+    {
+      "n": "75",
+      "l": "días de la primera línea de código a las tiendas"
+    },
+    {
+      "n": "0",
+      "l": "desarrolladores en nómina"
+    },
+    {
+      "n": "+130",
+      "l": "cambios propuestos al código, todos con mi sí"
+    }
+  ],
+  "chapters": [
+    {
+      "h": "Cómo empezó",
+      "p": [
+        "En mayo monté un prototipo en una herramienta sin código. Feo, pero real. Lo probó gente de verdad.",
+        "Me dijeron que el swipe sobraba. Les hice caso: el perfil se lee bajando, como una ficha. Y puse una regla mía: menos chat, más plan. Solo chateas con quien también te ha dicho que sí."
+      ]
+    },
+    {
+      "h": "Cómo se hizo",
+      "p": [
+        "El 2 de septiembre empezamos de cero: app nativa para iPhone y Android. Yo decido qué se construye y por qué. Claude escribe el código.",
+        "Desde el principio miré el gasto con la cabeza de FinOps. Nada nuevo que cueste dinero cada mes sin preguntarme antes.",
+        "Otra norma: si existe un estándar, se copia. El radio de búsqueda funciona como en las apps que ya conoces. No necesito reinventar un deslizador.",
+        "Tu ubicación nunca se comparte. Solo una distancia redondeada."
+      ]
+    },
+    {
+      "h": "Lo que salió mal",
+      "p": [
+        "La cuenta de desarrollador de Apple se quedó atascada más de un mes. En vez de esperar, metí Android en la primera versión. El retraso se convirtió en otra plataforma.",
+        "La lista de espera me dio la lección más cara. Mientras publicaba en Instagram, crecía. Cuando dejé de publicar, se paró en seco. NUDO no tiene un canal propio por existir: si no empujo yo, no entra nadie."
+      ]
+    },
+    {
+      "h": "Dónde está hoy",
+      "p": [
+        "Apple dijo que sí el 18 de noviembre y Google el 23. Podía sacar la de iPhone unos días antes. No quise: salen las dos a la vez.",
+        "El 7 de diciembre sale en España. Ahora toca lo difícil: que la use gente de verdad."
+      ]
+    }
+  ],
+  "lessons": [
+    "Algo mediocre en el mundo real enseña más que algo perfecto en Notion.",
+    "Si existe un estándar, cópialo. Innova solo donde está tu diferencia.",
+    "Un producto no trae gente por existir. Sin empuje, la lista se para."
+  ],
+  "tools": [
+    "Claude",
+    "Base44",
+    "React Native"
+  ],
+  "links": [
+    {
+      "label": "Ver nudo.me",
+      "href": "https://nudo.me"
+    }
+  ]
+}
