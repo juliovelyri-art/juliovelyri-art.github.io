@@ -1,6 +1,6 @@
 import { lab } from "./labs.mjs";
 
-export const SITE = "https://juliovelyri-art.github.io";
+export const SITE = "https://juliovelyri.com";
 const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const strip = (s = "") => String(s).replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 

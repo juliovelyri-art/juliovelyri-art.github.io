@@ -2,7 +2,7 @@
 
 Portfolio personal en español e inglés: quién soy, mi trabajo de día, NUDO, mis experimentos con IA (cada uno con su ficha) y cómo trabajo.
 
-- En vivo: https://juliovelyri-art.github.io/ (pendiente: juliovelyri.com)
+- En vivo: https://juliovelyri.com/ (GitHub Pages en juliovelyri-art/juliovelyri-art.github.io; DNS en Cloudflare)
 - Hecho con Vite, GSAP, Lenis y tipografías Archivo, Geist, Gloock y Poppins (la de NUDO), todo autoalojado.
 - Se publica solo en GitHub Pages con cada push a `main` (ver `.github/workflows/deploy.yml`).
 
@@ -39,7 +39,7 @@ Las páginas HTML **no se editan a mano**: se generan desde `/site` (en desarrol
 
 ## Al cambiar de dominio
 
-Cambiar `SITE` en `site/templates.mjs`, regenerar (`node site/build.mjs`) y añadir `public/CNAME`.
+El dominio se configura en el repo (Settings → Pages → Custom domain) y en el DNS de Cloudflare (registros A/AAAA de GitHub y CNAME de `www`, con la nube en gris). En el código, solo `SITE` en `site/templates.mjs` y regenerar (`node site/build.mjs`).
 
 ## Privacidad
 
