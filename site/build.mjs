@@ -52,13 +52,14 @@ export async function generate({ fresh = false } = {}) {
     const exps = loadExps(t.lang, EXPERIMENTS);
     const dir = t.lang === "es" ? "" : "en/";
     write(`${dir}index.html`, tpl.home(t, exps, o.paths.home));
+    write(`${t.paths.about.slice(1)}index.html`, tpl.about(t, exps, o.paths.about));
     write(`${t.paths.exps.slice(1)}index.html`, tpl.expIndex(t, exps, o.paths.exps));
     for (const e of exps) write(`${t.paths.exp(e.slug).slice(1)}index.html`, tpl.expPage(t, e, exps, o.paths.exp(e.slug)));
   }
   write("404.html", tpl.notFound(es));
 
   // sitemap y robots (van a /public, se publican tal cual)
-  const urls = [es, en].flatMap((t) => [t.paths.home, t.paths.exps, ...loadExps(t.lang, EXPERIMENTS).map((e) => t.paths.exp(e.slug))]);
+  const urls = [es, en].flatMap((t) => [t.paths.home, t.paths.about, t.paths.exps, ...loadExps(t.lang, EXPERIMENTS).map((e) => t.paths.exp(e.slug))]);
   writeFileSync(join(ROOT, "public/sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${tpl.SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
   writeFileSync(join(ROOT, "public/robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${tpl.SITE}/sitemap.xml\n`);
   return pages;

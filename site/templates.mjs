@@ -40,7 +40,7 @@ function head({ t, title, description, path, alt, ogImage = t.lang === "en" ? "/
 
 function nav(t, { onHome }) {
   const home = t.paths.home;
-  const href = (h) => (h === "@exps" ? t.paths.exps : onHome ? h : `${home}${h}`);
+  const href = (h) => (h === "@exps" ? t.paths.exps : h === "@about" ? t.paths.about : onHome ? h : `${home}${h}`);
   return `
   <header class="nav" id="nav">
     <a class="nav__logo" href="${onHome ? "#top" : home}" aria-label="${t.ui.home}"><i></i>julio velasco</a>
@@ -190,6 +190,7 @@ export function home(t, exps, alt) {
           <div class="guinea__txt">
             <p class="guinea__p rv">${t.about.guinea}</p>
             <p class="guinea__sport rv">${t.about.sport} <a href="${t.paths.exp("maraton")}">${t.about.sportLink} <span data-icon="arrow-up-right"></span></a></p>
+            <a class="btn btn--acc magnet rv" href="${t.paths.about}" style="margin-top:28px">${t.me.cta} <span class="arr" data-icon="arrow-up-right"></span></a>
           </div>
         </div>
         <div class="manifesto__foot">
@@ -251,6 +252,7 @@ export function home(t, exps, alt) {
             ${t.how.rules.map((r, i) => `<li class="rule rv"><span class="rule__n">${String(i + 1).padStart(2, "0")}</span><div><h3>${r.h}</h3><p>${r.p}</p></div></li>`).join("\n            ")}
           </ol>
         </div>
+        <p style="margin-top:36px"><a class="btn magnet rv" href="${t.paths.about}#knowhow">${t.me.howCta} <span class="arr" data-icon="arrow-up-right"></span></a></p>
       </div>
     </section>
 
@@ -303,6 +305,99 @@ function nudoBlock(t) {
 
 function runMini(t, e) {
   return `<div class="exp__lab"><div class="lab__bar"><span>${t.lang === "es" ? "km por semana" : "km per week"}</span><span>${e.dates || ""}</span></div><div class="lab__body"><div class="chart chart--mini" id="chart"><div class="chart__tip" id="chartTip"></div></div></div></div>`;
+}
+
+/* ---------- sobre mí ---------- */
+export function about(t, exps, alt) {
+  const m = t.me;
+  const go = (g) => (g === "exps" ? t.paths.exps : t.paths.exp(g));
+  const goLabel = (g) => (g === "exps" ? m.endExps : exps.find((e) => e.slug === g)?.title || "");
+  const catName = (c) => m.filters.find((f) => f.id === c)?.label || "";
+  const now = m.now.map((x) => `
+          <${x.go ? `a href="${go(x.go)}"` : "div"} class="mecard rv${x.go ? " mecard--go" : ""}">
+            <span class="label">${x.k}</span>
+            <h3>${x.h}</h3>
+            <p>${x.p}</p>
+            ${x.go ? `<span class="mecard__go" data-icon="arrow-up-right"></span>` : ""}
+          </${x.go ? "a" : "div"}>`).join("");
+  const rows = m.rows.map((r) => `
+          <details class="cvrow" data-cat="${r.cat}">
+            <summary><time class="cvrow__y">${r.y}</time><span class="cvrow__main"><b>${r.h}</b><span>${r.where}</span></span><span class="cvrow__cat">${catName(r.cat)}</span><span class="drawer__plus" aria-hidden="true"></span></summary>
+            <div class="cvrow__body"><p class="cvrow__where">${r.where}</p>${[].concat(r.p).map((x) => `<p>${x.replace("{n}", exps.length)}</p>`).join("")}${r.go ? `<a class="more" href="${go(r.go)}">${goLabel(r.go)} <span data-icon="arrow-up-right"></span></a>` : ""}</div>
+          </details>`).join("");
+  const filters = m.filters.map((f, i) => `<button class="chip" type="button" data-filter="${f.id}" aria-pressed="${i === 0}">${f.label}</button>`).join("");
+  const certs = m.certs.map((c) => `<li class="cert"><b>${c.h}</b><span>${c.by}</span></li>`).join("");
+  const langs = m.langs.map((l) => `<li class="cert"><b>${l.h}</b><span>${l.p}</span></li>`).join("");
+  const rules = t.how.rules.map((r, i) => `
+            <li class="rule rule--long rv"><span class="rule__n">${String(i + 1).padStart(2, "0")}</span><div><h3>${r.h}</h3><p>${r.p}</p><p class="rule__more">${r.more || ""}</p></div></li>`).join("");
+
+  return doc([
+    head({ t, title: m.metaTitle, description: m.metaDescription, path: t.paths.about, alt }),
+    `<body class="page-about">
+  <div class="grain" aria-hidden="true"></div>`,
+    nav(t, { onHome: false }),
+    `
+  <main id="top">
+    <section class="xhead mehead">
+      <div class="wrap mehead__grid">
+        <div>
+          <a class="crumb" href="${t.paths.home}">← ${t.ui.backHome}</a>
+          <h1 class="h1">${m.title}<br /><em>${m.em}</em></h1>
+          <p class="lead rv" style="margin-top:28px">${m.lead}</p>
+        </div>
+        <figure class="mehead__photo rv"><img src="/img/julio-corriendo.webp" alt="${esc(m.photoAlt)}" width="1200" height="1500" /></figure>
+      </div>
+    </section>
+
+    <section class="menow" aria-label="${esc(m.nowTitle)}">
+      <div class="wrap">
+        <h2 class="label menow__t">${m.nowTitle}</h2>
+        <div class="menow__grid">${now}
+        </div>
+      </div>
+    </section>
+
+    <section class="sec cv" id="trayectoria" aria-label="${esc(strip(m.cvTitle))}">
+      <div class="wrap">
+        <h2 class="h2 rv">${m.cvTitle}<br /><em>${m.cvEm}</em></h2>
+        <p class="lead rv" style="margin-top:24px">${m.cvLead}</p>
+        <div class="cv__filters rv" role="group" aria-label="${esc(m.cvLead)}">${filters}</div>
+        <div class="cv__list" id="cvList">${rows}
+        </div>
+        <div class="cv__extra">
+          <div><h3 class="label cv__h">${m.certTitle}</h3><ul class="certs">${certs}</ul></div>
+          <div><h3 class="label cv__h">${m.langTitle}</h3><ul class="certs">${langs}</ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec rules" id="knowhow" aria-label="${esc(strip(m.howTitle))}">
+      <div class="wrap">
+        <h2 class="h2 rv">${m.howTitle}<br /><em>${m.howEm}</em></h2>
+        <p class="lead rv" style="margin-top:24px">${m.howLead}</p>
+        <div class="rules__grid">
+          <figure class="rules__photo rv"><img src="/img/julio-trabajo.webp" alt="${esc(t.how.photoAlt)}" width="1200" height="1500" loading="lazy" /><figcaption>${t.how.caption}</figcaption></figure>
+          <ol class="rules__list">${rules}
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec meend">
+      <div class="wrap">
+        <h2 class="h2 rv">${m.endTitle}</h2>
+        <p class="lead rv" style="margin-top:24px">${m.endP}</p>
+        <p class="meend__btns rv"><a class="btn btn--acc magnet" href="${t.paths.exp("nudo")}">${m.endNudo} <span class="arr" data-icon="arrow-up-right"></span></a><a class="btn magnet" href="${t.paths.exps}">${m.endExps} <span class="arr" data-icon="arrow-up-right"></span></a></p>
+      </div>
+    </section>
+`,
+    contactBlock(t),
+    `  </main>`,
+    terminal(t),
+    `  <script type="module" src="/src/about.js"></script>
+</body>
+</html>`,
+  ]);
 }
 
 /* ---------- índice de experimentos ---------- */

@@ -102,7 +102,7 @@ function initRoles() {
 function initField() {
   const c = $("#field");
   const ctx = c.getContext("2d");
-  let w, h, dpr, pts = [], mx = -999, my = -999, visible = true, color = "#ecebe5", acc = "#d2f04a";
+  let w, h, dpr, pts = [], mx = -999, my = -999, visible = true, color = "#ecebe5", acc = "#4cc6ff";
   const readColors = () => {
     const cs = getComputedStyle(document.documentElement);
     color = cs.getPropertyValue("--ink").trim();
